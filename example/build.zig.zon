@@ -1,0 +1,22 @@
+.{
+    .name = .my_excel_functions,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x2cf9360d66192df2,
+
+    .dependencies = .{
+        .xll = .{
+            // When using a published release:
+            // .url = "https://github.com/alexjreid/zigxll/archive/refs/tags/v0.5.1.tar.gz",
+            // .hash = "xll-0.5.1-<hash>",
+            // For local development where this dir is relative to zigxll, use path:
+            .path = "..",
+        },
+    },
+
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}

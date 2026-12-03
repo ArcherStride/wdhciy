@@ -1,0 +1,15 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.zig-cache
+zig-pkg
+dist_example
+zig-out
+packager/src
+packager/excel
+.claude
+output.xll
+.ziggy*
+*.xll
+.DS_Store
+.xwin-cache
+CLAUDE.md
+example/src/lua_generated.zig
